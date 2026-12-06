@@ -1,0 +1,6 @@
+numpy>=1.26
+scipy>=1.11
+soundfile>=0.12
+streamlit>=1.32
+plotly>=5.18
+faster-whisper>=1.2,<2

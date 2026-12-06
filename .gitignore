@@ -1,0 +1,52 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+models/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Temporary audio / uploads
+tmp/
+temp/
+*.tmp
+uploads/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local release verification, credentials, and generated exports
+.test-tmp/
+.env
+.env.*
+!.env.example
+*.log
+exports/
+generated_audio/
+.streamlit/cache/
